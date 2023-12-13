@@ -12,6 +12,8 @@ De gebruiker is een klant of potentiële investeerder die interesse heeft in 'bR
 
 2. Als 'klant of pontentiële investeerder' wil ik 'contact opnemen' zodat 'ik in contact kan komen met bRAIN'
 
+3. Als 'klant of pontentiële investeerder' wil ik 'een artikel kunnen terug vinden' zodat 'ik een specifiek artikel kan vinden'
+
 
 ### Materiaal 
 [How User Scenarios Help to Improve Your UX](http://blog.usabilla.com/how-user-scenarios-help-to-improve-your-ux/)
