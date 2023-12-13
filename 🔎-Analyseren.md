@@ -1,11 +1,6 @@
-Voordat je een Wireflow gaat tekenen moet je goed beschrijven wie de gebruiker is en wat de doelen van de gebruiker zijn. Daarna kun je met een User Story de interactie beschrijven die je wil ontwerpen.
-
 ### Aanpak
-**Schrijf eerst wie de gebruiker is van jouw opdracht**
 
-De gebruiker is een klant of potentiële investeerder die interesse heeft in bRAIN
-**en wat de gebruiker wil bereiken,**
-De gebruiker wil meer informatie vinden over bRAIN en de oplossing die ze bieden voor het probleem en willen daarna contact opnemen. 
+De gebruiker is een klant of potentiële investeerder die interesse heeft in 'bRAIN'. De gebruiker wil meer informatie vinden over bRAIN en de oplossing die ze bieden voor het probleem. Na het verkrijgen van deze informatie, heeft de gebruiker als doel om contact op te nemen met bRAIN.
 
 **wat is de User Goal?**
 
