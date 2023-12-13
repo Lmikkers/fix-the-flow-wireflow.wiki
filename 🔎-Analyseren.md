@@ -6,7 +6,7 @@ en wat de gebruiker wil bereiken,
 wat is de User Goal?
 
 
-Schrijf een User Story van een interactieg element: Als 'gebruiker' wil ik 'functionaliteit' zodat 'meerwaarde'
+Schrijf een User Story van een interactief element: Als 'gebruiker' wil ik 'functionaliteit' zodat 'meerwaarde'
 
 
 ### Materiaal 
