@@ -8,11 +8,11 @@ De gebruiker is een klant of potentiële investeerder die interesse heeft in 'bR
 
 ### Schrijf een User Story van een interactief element:
 
-1. Als 'klant of pontentiële investeerder' wil ik 'verschillende daken kunnen selecteren' zodat 'ik zie wat bij welk dak hoort'
+1. Als 'klant of potentiële investeerder' wil ik 'verschillende daken kunnen selecteren' zodat 'ik zie wat bij welk dak hoort'
 
-2. Als 'klant of pontentiële investeerder' wil ik 'contact opnemen' zodat 'ik in contact kan komen met bRAIN'
+2. Als 'klant of potentiële investeerder' wil ik 'contact opnemen' zodat 'ik in contact kan komen met bRAIN'
 
-3. Als 'klant of pontentiële investeerder' wil ik 'een artikel kunnen terug vinden' zodat 'ik een specifiek artikel kan vinden'
+3. Als 'klant of potentiële investeerder' wil ik 'een artikel kunnen terug vinden' zodat 'ik specifieke informatie kan vinden en mij beter kan verdiepen in het onderwerp'
 
 
 ### Materiaal 
