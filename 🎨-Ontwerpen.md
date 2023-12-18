@@ -13,3 +13,7 @@ Hieronder staat een  voorbeeld van een Wireflow met de _User Story_ `Als bezoeke
 3. Geef met pijlen de _User Flow_ aan
 4. Geef elke state een nummer en titel
 5. Schrijf onder elke state wat een gebruiker doet en wat de interface moet laten zien
+
+
+![image](https://github.com/Lmikkers/fix-the-flow-wireflow/assets/94455811/cbdc1d94-baee-4715-9528-ed5c125a398e)
+
