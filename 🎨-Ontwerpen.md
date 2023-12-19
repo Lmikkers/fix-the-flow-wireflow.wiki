@@ -20,3 +20,4 @@
 
 
 ## Breakdown schets
+![image](https://github.com/Lmikkers/fix-the-flow-wireflow/assets/94455811/fc55095e-e79b-46ea-9cb7-ee2ea72768a1)
