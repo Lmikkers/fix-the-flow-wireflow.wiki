@@ -12,6 +12,10 @@
 > 5. Schrijf onder elke state wat een gebruiker doet en wat de interface moet laten zien
 
 
+### Computer versie
+![image](https://github.com/Lmikkers/fix-the-flow-wireflow/assets/94455811/28cf5d4f-b211-425d-9a46-58e0a292666a)
+
+### Telefoon versie
 ![image](https://github.com/Lmikkers/fix-the-flow-wireflow/assets/94455811/cbee8214-1159-4482-bf56-191911bfee5d)
 
 
