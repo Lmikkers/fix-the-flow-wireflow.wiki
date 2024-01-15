@@ -2,11 +2,11 @@
 
 De gebruiker is een klant of potentiële investeerder die interesse heeft in 'bRAIN'. De gebruiker wil meer informatie vinden over bRAIN en de oplossing die ze bieden voor het probleem. Na het verkrijgen van deze informatie, heeft de gebruiker als doel om contact op te nemen met bRAIN.
 
-**wat is de User Goal?**
+**Wat is de User Goal?**
 
 **User Goal:** "Ik wil meer informatie verkrijgen over bRAIN om duidelijkheid te krijgen over welke problemen ze kunnen oplossen en hoe ze dat doen. Ik wil weten wie bRAIN is, welke oplossingen ze bieden en hoe ik contact met hen kan opnemen."
 
-### Schrijf een User Story van een interactief element:
+### User Story van een interactief element:
 
 1. Als 'klant of potentiële investeerder' wil ik 'verschillende daken kunnen selecteren' zodat 'ik zie wat bij welk dak hoort'
 
